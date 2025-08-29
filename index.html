@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canasta Básica Tributaria</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container my-5">
+    <h1 class="mb-4 text-center">Canasta Básica Tributaria (2019)</h1>
+
+    <div class="accordion" id="canastaAccordion">
+
+      <!-- Panes y Tortillas -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+            Panes y Tortillas
+          </button>
+        </h2>
+        <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Barra de pan o melcochón corriente</li>
+              <li>Pan dulce, bollo, bonete</li>
+              <li>Tortillas de maíz (no fritas ni tostadas)</li>
+              <li>Trenza o arrollado de queso</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arroz, Cereales, Harinas y Pastas -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+            Arroz, Cereales, Harinas y Pastas
+          </button>
+        </h2>
+        <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Arroz blanco (según norma oficial)</li>
+              <li>Avena, avena integral, maicena</li>
+              <li>Trigo, maíz (para alimentos)</li>
+              <li>Harina de maíz, trigo, yuca o pejibaye</li>
+              <li>Pastas sin relleno ni aditivos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Leches, Quesos y Derivados -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+            Leches, Quesos y Derivados
+          </button>
+        </h2>
+        <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Leche líquida (entera, descremada, deslactosada, fortificada)</li>
+              <li>Leche en polvo (entera, semidescremada, descremada, deslactosada, fortificada)</li>
+              <li>Leche agria</li>
+              <li>Natilla (excepto light)</li>
+              <li>Queso fresco, cuajada (no madurados, no mozzarella)</li>
+              <li>Queso rallado o molido (no parmesano, no mozzarella)</li>
+              <li>Fórmulas maternizadas y suplementos lácteos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carnes de Res -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+            Carnes de Res
+          </button>
+        </h2>
+        <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Bistec</li>
+              <li>Carne molida</li>
+              <li>Cecina / quititeña</li>
+              <li>Costilla</li>
+              <li>Hígado</li>
+              <li>Jarrete, hueso de pescuezo, osobuco</li>
+              <li>Mondongo</li>
+              <li>Posta o trocitos</li>
+              <li>Rabo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carnes de Cerdo -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5">
+            Carnes de Cerdo
+          </button>
+        </h2>
+        <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Bistec</li>
+              <li>Posta o trocitos</li>
+              <li>Chuleta</li>
+              <li>Pellejo</li>
+              <li>Rabo, cabeza y orejas</li>
+              <li>Tocino</li>
+              <li>Costilla</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pollo, Gallina, Gallo y Huevos -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6">
+            Pollo, Gallina, Gallo y Huevos
+          </button>
+        </h2>
+        <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Alas de pollo</li>
+              <li>Pollo entero limpio</li>
+              <li>Menudos o vísceras</li>
+              <li>Muslitos o nuggets crudos</li>
+              <li>Pierna o muslo entero</li>
+              <li>Trocitos</li>
+              <li>Pechuga con hueso</li>
+              <li>Huevos de gallina</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Embutidos -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7">
+            Embutidos
+          </button>
+        </h2>
+        <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Chorizo (no ahumado)</li>
+              <li>Mortadela (res, cerdo, pollo, gallina, gallo)</li>
+              <li>Salchicha (ave, res o cerdo)</li>
+              <li>Salchichón (ave, res o cerdo)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Atunes y Pescados -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8">
+            Atunes y Pescados
+          </button>
+        </h2>
+        <div id="collapse8" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Atún en aceite (no de oliva)</li>
+              <li>Atún con vegetales</li>
+              <li>Cabezas de pescado (recortes)</li>
+              <li>Chuleta de bolillo</li>
+              <li>Pescado entero</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aceites y Grasas -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9">
+            Aceites, Margarinas y Grasas
+          </button>
+        </h2>
+        <div id="collapse9" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Aceite de girasol, maíz, palma africana, soya</li>
+              <li>Manteca vegetal</li>
+              <li>Margarina</li>
+              <li>Mezcla de crema láctea con grasa vegetal</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frutas -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10">
+            Frutas
+          </button>
+        </h2>
+        <div id="collapse10" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Aguacate, banano, carambola, cas, coco, cuadrado, guaba, guanábana, guineo</li>
+              <li>Jocote, limón (dulce, mandarina, mesino), mamón</li>
+              <li>Mango, manzana de agua, manzana rosa, maracuyá</li>
+              <li>Marañón, melón, mora, nance, naranja (dulce y agria)</li>
+              <li>Papaya, pejibaye, piña, plátano, sandía, tamarindo, yuplón</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vegetales -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse11">
+            Vegetales, Leguminosas y Hortalizas
+          </button>
+        </h2>
+        <div id="collapse11" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Ajo, ayote, camote, cebolla, chayote, chile dulce, chile picante</li>
+              <li>Chiverre, coliflor, cubaces, culantro, elote blanco y amarillo</li>
+              <li>Flor de itabo, frijol de soya, frijoles (blancos, negros, rojos)</li>
+              <li>Frijoles tiernos, garbanzos, hojas de plátano, lechuga</li>
+              <li>Maíz cascado, malanga, ñame, ñampí, papa, pepino, pipián</li>
+              <li>Rábano, remolacha, repollo, sorgo, tiquizque, tomate</li>
+              <li>Vainica, yuca, zanahoria</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Otros Alimentos -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse12">
+            Otros Productos Alimenticios
+          </button>
+        </h2>
+        <div id="collapse12" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Azúcar blanco y refinado</li>
+              <li>Consomé de pollo y res</li>
+              <li>Gelatina en polvo</li>
+              <li>Miel de abeja</li>
+              <li>Sal fina o refinada</li>
+              <li>Siropes de caña</li>
+              <li>Tapa de dulce (en polvo o sólido)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bebidas -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse13">
+            Productos para Bebidas
+          </button>
+        </h2>
+        <div id="collapse13" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Café en grano o molido (no soluble ni descafeinado)</li>
+              <li>Cebada</li>
+              <li>Cocoa en polvo sin azúcar</li>
+              <li>Horchata o pinolillo</li>
+              <li>Preparaciones nutricionales balanceadas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Higiene y Cuidado -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse14">
+            Higiene, Limpieza y Cuidado Personal
+          </button>
+        </h2>
+        <div id="collapse14" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Bombillas de filamento, fósforos</li>
+              <li>Carbolina</li>
+              <li>Cepillo y pasta de dientes, hilo dental</li>
+              <li>Escoba, pala, palo para limpiar</li>
+              <li>Pañal desechable</li>
+              <li>Papel higiénico</li>
+              <li>Piojicida</li>
+              <li>Toallas sanitarias delgadas</li>
+              <li>Copa menstrual</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bienes Escolares -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse15">
+            Bienes Escolares
+          </button>
+        </h2>
+        <div id="collapse15" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Bolígrafo desechable</li>
+              <li>Borrador de caucho o plástico</li>
+              <li>Calzado escolar negro (precio regulado)</li>
+              <li>Colores, crayones, témperas</li>
+              <li>Compás escolar, escuadras, transportador</li>
+              <li>Cuadernos</li>
+              <li>Goma, plastilina</li>
+              <li>Hojas de papel</li>
+              <li>Lápices (negros y de color), tajador</li>
+              <li>Regla escolar</li>
+              <li>Tiza en barritas</li>
+              <li>Uniforme escolar o colegial</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Insumos -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse16">
+            Insumos
+          </button>
+        </h2>
+        <div id="collapse16" class="accordion-collapse collapse" data-bs-parent="#canastaAccordion">
+          <div class="accordion-body">
+            <ul>
+              <li>Caña de azúcar</li>
+              <li>Carne en canal</li>
+              <li>Harina de soya</li>
+              <li>Sal gruesa</li>
+              <li>Panes congelados listos para hornear</li>
+              <li>Leña</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
